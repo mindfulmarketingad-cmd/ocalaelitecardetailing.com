@@ -233,6 +233,7 @@ function page(opts) {
   <link rel="stylesheet" href="/assets/css/site.css">
   ${extraHead}
   ${schemaBlocks}
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9332749804326149" crossorigin="anonymous"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
