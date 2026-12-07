@@ -61,7 +61,7 @@ const privacy = {
     ] },
     { p: 'We do not collect payment card details through this website. Payment is handled directly between you and the operator performing the work.' },
     { h2: 'Information Collected Automatically' },
-    { p: 'Our hosting provider and infrastructure services record standard technical information such as IP address, browser type, referring page, and timestamps as part of delivering and securing the site. This site does not use advertising trackers or third-party behavioural profiling cookies. If analytics are added in the future, this policy will be updated before they are enabled.' },
+    { p: 'Our hosting provider and infrastructure services record standard technical information such as IP address, browser type, referring page, and timestamps as part of delivering and securing the site. We do not run our own advertising trackers. Third-party advertising technology is described in the Advertising and Google AdSense section below.' },
     { h2: 'How We Use Your Information' },
     { list: [
       'To respond to your booking request, quote it, and schedule the appointment',
@@ -72,6 +72,8 @@ const privacy = {
       'To improve our services and the content of this website'
     ] },
     { p: 'We do not sell your personal information, and we do not share it with advertisers or data brokers.' },
+    { h2: 'Advertising and Google AdSense' },
+    { p: 'This website displays advertisements served by Google AdSense. Google, as a third-party vendor, uses cookies, including the DoubleClick cookie, to serve ads based on your prior visits to this website and other websites on the internet. Google\u2019s use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and other sites. You can opt out of personalized advertising by visiting Google Ads Settings at https://adssettings.google.com, or opt out of some third-party vendors\u2019 use of cookies for personalized advertising at https://www.aboutads.info. You can learn more about how Google uses information from sites that use its services at https://policies.google.com/technologies/partner-sites.' },
     { h2: 'Who We Share It With' },
     { p: 'Booking details are shared with the independent detailing operator assigned to your appointment, limited to what that operator needs to reach you and complete the work. We also use service providers who process data on our behalf, including our website host and Supabase, which stores form submissions in a managed database. Those providers are permitted to use the information only to provide services to us.' },
     { p: 'We may disclose information where required by law, to enforce our terms, or to protect the rights, property, or safety of our customers, our operators, or the public.' },
